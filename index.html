@@ -1,11 +1,78 @@
 <!doctype html>
-<html lang="en">
+<html lang="ka">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>შხუკის თამაში</title>
     <link rel="stylesheet" href="style.css" />
-    <script src=" scrept.js" defer></script>
+    <script src="script.js" defer></script>
   </head>
-  <body></body>
+  <body>
+    <main class="game-shell">
+      <section class="game-card" aria-label="გველის თამაში">
+        <header class="game-header">
+          <div>
+            <p class="eyebrow">კლასიკური თამაში</p>
+            <h1>გველი</h1>
+          </div>
+          <div class="score-box">
+            <span>ქულა</span>
+            <strong id="score">0</strong>
+          </div>
+        </header>
+
+        <div class="board-wrap">
+          <canvas
+            id="gameCanvas"
+            width="480"
+            height="480"
+            aria-label="სათამაშო ველი"
+          ></canvas>
+          <div id="gameOverlay" class="game-overlay">
+            <h2 id="overlayTitle">გაკეთდი!</h2>
+            <p id="overlayText">დააჭირე დაწყებას</p>
+            <button id="startButton" type="button">დაწყება</button>
+          </div>
+        </div>
+
+        <div class="controls" aria-label="მართვის ღილაკები">
+          <button
+            class="control up"
+            data-direction="up"
+            type="button"
+            aria-label="ზემოთ"
+          >
+            ▲
+          </button>
+          <button
+            class="control left"
+            data-direction="left"
+            type="button"
+            aria-label="მარცხნივ"
+          >
+            ◀
+          </button>
+          <button
+            class="control down"
+            data-direction="down"
+            type="button"
+            aria-label="ქვემოთ"
+          >
+            ▼
+          </button>
+          <button
+            class="control right"
+            data-direction="right"
+            type="button"
+            aria-label="მარჯვნივ"
+          >
+            ▶
+          </button>
+        </div>
+        <button id="restartButton" class="restart-button" type="button">
+          ხელიდან დაწყება
+        </button>
+      </section>
+    </main>
+  </body>
 </html>
